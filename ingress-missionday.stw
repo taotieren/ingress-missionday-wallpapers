@@ -1,0 +1,10 @@
+# Simple Timed Wallpaper
+# taotieren <admin@taotieren.com>
+# 2026-02-20
+#
+# Activate with `settimed ingress-missionday` from the `wallutils` package.
+#
+stw: 1.0
+name: ingress-missionday
+format: /usr/share/backgrounds/ingress-missionday/%s
+@07:00: 2026.6.7_FoShan_2160P.png.jpeg
